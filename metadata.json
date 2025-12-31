@@ -1,0 +1,5 @@
+{
+  "name": "HabitFlow",
+  "description": "A minimal, offline habit-tracking dashboard focusing on consistency and progress.",
+  "requestFramePermissions": []
+}
